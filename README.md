@@ -54,7 +54,7 @@ The heart of the engine lies in its mathematical model. Below are the equations 
 
 #### 1. Engine Load ($L$)
 The engine load is determined by the operating mode plus a normal distribution of noise to simulate real-world variability.
-$$L = (\text{mode\_load} \times 100) + \mathcal{N}(0, 3)$$
+$$L = (\text{mode load} \times 100) + \mathcal{N}(0, 3)$$
 
 #### 2. Engine RPM ($R$)
 RPM scales linearly with load.
